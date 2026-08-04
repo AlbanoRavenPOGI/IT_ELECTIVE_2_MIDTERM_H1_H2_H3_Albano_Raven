@@ -1,0 +1,428 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\home\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\checkout\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\checkout\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\checkout\\history.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\checkout\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\views\\cart\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\repositories\\transactionrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\repositories\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\repositories\\shoppingcartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\repositories\\productrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\repositories\\cartrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\models\\transaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\models\\shoppingcart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\models\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\models\\cartitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\dtos\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\dtos\\updatecartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\dtos\\checkoutformdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\dtos\\checkoutformdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\dtos\\addtocartdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\controllers\\checkoutcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|c:\\users\\raven\\onedrive\\desktop\\it_elective_2_midterm_h1_h2_h3_albano_raven\\pos\\pos\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{0DAAA866-1ED0-4D82-BF88-E4AFCC2758E8}|POS\\POS.csproj|solutionrelative:pos\\controllers\\cartcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Home\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Home\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Home\\Privacy.cshtml",
+              "RelativeToolTip": "POS\\Views\\Home\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T17:07:11.955Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ShoppingCartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\ShoppingCartRepository.cs",
+              "RelativeDocumentMoniker": "POS\\Repositories\\ShoppingCartRepository.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\ShoppingCartRepository.cs",
+              "RelativeToolTip": "POS\\Repositories\\ShoppingCartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:46:28.788Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "POS\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADgAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T15:17:40.134Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransactionRepository.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\TransactionRepository.cs",
+              "RelativeDocumentMoniker": "POS\\Repositories\\TransactionRepository.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\TransactionRepository.cs",
+              "RelativeToolTip": "POS\\Repositories\\TransactionRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:12:18.519Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Cart\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Cart\\Index.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Cart\\Index.cshtml",
+              "RelativeToolTip": "POS\\Views\\Cart\\Index.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB8AAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T15:21:12.115Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Checkout\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Checkout\\Confirmation.cshtml",
+              "RelativeToolTip": "POS\\Views\\Checkout\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACEAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T15:22:01.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "History.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Checkout\\History.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Checkout\\History.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Checkout\\History.cshtml",
+              "RelativeToolTip": "POS\\Views\\Checkout\\History.cshtml",
+              "ViewState": "AgIAAAEAAAAAAAAAAADwvyQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T15:22:26.329Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Checkout\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Checkout\\Index.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Checkout\\Index.cshtml",
+              "RelativeToolTip": "POS\\Views\\Checkout\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T15:21:37.575Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Products\\Index.cshtml",
+              "RelativeToolTip": "POS\\Views\\Products\\Index.cshtml",
+              "ViewState": "AgIAABcAAAAAAAAAAADwv0gAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T15:20:40.963Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ProductRepository.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\ProductRepository.cs",
+              "RelativeDocumentMoniker": "POS\\Repositories\\ProductRepository.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\ProductRepository.cs",
+              "RelativeToolTip": "POS\\Repositories\\ProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAClAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:11:37.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CartRepository.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\CartRepository.cs",
+              "RelativeDocumentMoniker": "POS\\Repositories\\CartRepository.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Repositories\\CartRepository.cs",
+              "RelativeToolTip": "POS\\Repositories\\CartRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:12:00.681Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "POS\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "POS\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-04T16:02:52.626Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Transaction.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\Transaction.cs",
+              "RelativeDocumentMoniker": "POS\\Models\\Transaction.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\Transaction.cs",
+              "RelativeToolTip": "POS\\Models\\Transaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:07:12.049Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ShoppingCart.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\ShoppingCart.cs",
+              "RelativeDocumentMoniker": "POS\\Models\\ShoppingCart.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\ShoppingCart.cs",
+              "RelativeToolTip": "POS\\Models\\ShoppingCart.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:06:53.104Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\Product.cs",
+              "RelativeDocumentMoniker": "POS\\Models\\Product.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\Product.cs",
+              "RelativeToolTip": "POS\\Models\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:06:02.65Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "POS\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "POS\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T17:06:39.948Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "CartItem.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\CartItem.cs",
+              "RelativeDocumentMoniker": "POS\\Models\\CartItem.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Models\\CartItem.cs",
+              "RelativeToolTip": "POS\\Models\\CartItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:06:29.009Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UpdateCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\DTOs\\UpdateCartDTO.cs",
+              "RelativeDocumentMoniker": "POS\\DTOs\\UpdateCartDTO.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\DTOs\\UpdateCartDTO.cs",
+              "RelativeToolTip": "POS\\DTOs\\UpdateCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:07:59.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "AddToCartDTO.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\DTOs\\AddToCartDTO.cs",
+              "RelativeDocumentMoniker": "POS\\DTOs\\AddToCartDTO.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\DTOs\\AddToCartDTO.cs",
+              "RelativeToolTip": "POS\\DTOs\\AddToCartDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:07:36.759Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "POS\\Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "POS\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAABIAAAAAAAAAAAAowA0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:12:48.3Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "POS\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "POS\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T17:06:20.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CartController.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\CartController.cs",
+              "RelativeDocumentMoniker": "POS\\Controllers\\CartController.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\CartController.cs",
+              "RelativeToolTip": "POS\\Controllers\\CartController.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAowBcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:13:06.887Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CheckoutFormDTO.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\DTOs\\CheckoutFormDTO.cs",
+              "RelativeDocumentMoniker": "POS\\DTOs\\CheckoutFormDTO.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\DTOs\\CheckoutFormDTO.cs",
+              "RelativeToolTip": "POS\\DTOs\\CheckoutFormDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:08:17.336Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CheckoutController.cs",
+              "DocumentMoniker": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\CheckoutController.cs",
+              "RelativeDocumentMoniker": "POS\\Controllers\\CheckoutController.cs",
+              "ToolTip": "C:\\Users\\raven\\OneDrive\\Desktop\\IT_ELECTIVE_2_MIDTERM_H1_H2_H3_Albano_Raven\\POS\\POS\\Controllers\\CheckoutController.cs",
+              "RelativeToolTip": "POS\\Controllers\\CheckoutController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-04T15:13:29.108Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

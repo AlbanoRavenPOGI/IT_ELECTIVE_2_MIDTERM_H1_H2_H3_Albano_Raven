@@ -1,0 +1,28 @@
+﻿@model POS.DTOs.CheckoutFormDTO
+@{
+    ViewData["Title"] = "Checkout";
+}
+
+<div class="max-w-xl mx-auto bg-gray-900 border border-gray-800 p-8 rounded-2xl">
+    <h1 class="text-3xl font-black italic text-white mb-6">CHECKOUT</h1>
+
+    <div asp-validation-summary="All" class="mb-4 text-red-400 text-sm"></div>
+
+    <form asp-action="Process" method="post" class="space-y-4">
+        <div>
+            <label class="block text-xs font-bold text-gray-400 uppercase mb-2">Customer Name *</label>
+            <input asp-for="CustomerName" class="w-full bg-gray-800 border border-gray-700 text-white p-3 rounded-xl focus:outline-none focus:border-orange-500" placeholder="e.g. John Doe" />
+            <span asp-validation-for="CustomerName" class="text-red-500 text-xs mt-1 block"></span>
+        </div>
+
+        <div>
+            <label class="block text-xs font-bold text-gray-400 uppercase mb-2">Customer Email (Optional)</label>
+            <input asp-for="CustomerEmail" class="w-full bg-gray-800 border border-gray-700 text-white p-3 rounded-xl focus:outline-none focus:border-orange-500" placeholder="e.g. john@nike.com" />
+            <span asp-validation-for="CustomerEmail" class="text-red-500 text-xs mt-1 block"></span>
+        </div>
+
+        <button type="submit" class="w-full bg-orange-500 hover:bg-orange-600 text-black font-black py-4 rounded-xl uppercase text-sm tracking-wider glow-orange transition-all mt-4">
+            Confirm Payment & Complete Sale
+        </button>
+    </form>
+</div>
